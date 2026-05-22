@@ -1,4 +1,4 @@
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 
 const toneStyles: Record<string, string> = {
   pink: 'bg-accent-pink/20 text-accent-pink',
